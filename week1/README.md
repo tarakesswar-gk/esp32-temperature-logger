@@ -39,7 +39,7 @@ the Wokwi Serial Monitor.
 - Error handling
 
 ## Wokwi Project Link
-PASTE_YOUR_WOKWI_LINK_HERE
+https://wokwi.com/projects/483416760558453761
 
 ## Deliverables
 - sketch.ino
