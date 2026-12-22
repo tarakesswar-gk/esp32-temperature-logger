@@ -37,4 +37,4 @@ The project was tested using the Wokwi ESP32 simulator. Temperature and humidity
 Refer to `temperature_log.csv` for sample saved readings.
 
 ## Simulation
-Wokwi Project Link: [Paste your Wokwi project link here]
+Wokwi Project Link: https://wokwi.com/projects/483416760558453761
